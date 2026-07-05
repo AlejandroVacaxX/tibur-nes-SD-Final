@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiburones SD - Sistema de Gestión</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Notificaciones flotantes (Toasts) -->
+    <div id="toast-container" class="toast-container"></div>
+
+    <!-- Overlay de carga -->
+    <div id="loader" class="loader-overlay hidden">
+        <div class="spinner"></div>
+        <p>Procesando operación con Tuxedo...</p>
+    </div>
+
+    <div class="app-layout">
+        <!-- Menú Lateral -->
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="icon">🦈</span>
+                <h1>Tiburones SD</h1>
+            </div>
+
+            <nav class="main-nav">
+
+                <button class="nav-item active" data-target="view-insert" data-title="Nuevo Registro"
+                    data-subtitle="Agrega un nuevo tiburón a la base de datos">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 5v14M5 12h14" />
+                    </svg>
+                    Insertar
+                </button>
+                <button class="nav-item" data-target="view-select" data-title="Buscar Registro"
+                    data-subtitle="Consulta la información de un tiburón existente">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                    </svg>
+                    Consultar
+                </button>
+                <button class="nav-item" data-target="view-update" data-title="Actualizar Registro"
+                    data-subtitle="Modifica los datos de un tiburón">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 20h9M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4 Z" />
+                    </svg>
+                    Actualizar
+                </button>
+                <button class="nav-item danger" data-target="view-delete" data-title="Eliminar Registro"
+                    data-subtitle="Remueve permanentemente un registro">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path
+                            d="M3 6h18M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2" />
+                    </svg>
+                    Eliminar
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Contenido Principal -->
+        <main class="content-area">
+            <header class="top-header">
+                <div class="header-text">
+                    <h2 id="current-view-title">Nuevo Registro</h2>
+                    <p id="current-view-subtitle">Agrega un nuevo tiburón a la base de datos</p>
+                </div>
+            </header>
+
+            <div class="views-container">
+                <!-- INSERTAR -->
+                <section id="view-insert" class="view-section active">
+                    <form id="form-insert" class="glass-panel">
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="ins_nombre">Nombre del Tiburón</label>
+                                <input type="text" id="ins_nombre" placeholder="Ej. Gran Tiburón Blanco" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ins_genero">Género</label>
+                                <select id="ins_genero" required>
+                                    <option value="" disabled selected>Seleccionar...</option>
+                                    <option value="M">Macho</option>
+                                    <option value="F">Hembra</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ins_etapa">Etapa de Desarrollo</label>
+                                <input type="text" id="ins_etapa" placeholder="Ej. Adulto" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ins_pies">Longitud (Pies)</label>
+                                <input type="number" id="ins_pies" min="0" placeholder="0" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="ins_pulgadas">Longitud (Pulgadas)</label>
+                                <input type="number" id="ins_pulgadas" min="0" max="11" placeholder="0" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="ins_id_especie">ID de Especie</label>
+                                <input type="number" id="ins_id_especie" placeholder="Identificador numérico" required>
+                            </div>
+
+                            <div class="form-group full-width">
+                                <label for="ins_descripcion">Descripción</label>
+                                <textarea id="ins_descripcion" rows="3" placeholder="Detalles adicionales..."
+                                    required></textarea>
+                            </div>
+                        </div>
+
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                Guardar Registro
+                            </button>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- CONSULTAR -->
+                <section id="view-select" class="view-section">
+                    <form id="form-select" class="glass-panel search-panel">
+                        <div class="form-group">
+                            <label for="sel_nombre">Nombre del Tiburón a Consultar</label>
+                            <div class="input-with-button">
+                                <input type="text" id="sel_nombre" placeholder="Ej. Gran Tiburón Blanco" required>
+                                <button type="submit" class="btn btn-secondary">Buscar</button>
+                            </div>
+                        </div>
+                    </form>
+                    
+                    <div id="select-results" class="results-panel hidden glass-panel mt-4">
+                        <!-- Aquí se renderizan los datos consultados -->
+                    </div>
+                </section>
+
+                <!-- ACTUALIZAR -->
+                <section id="view-update" class="view-section">
+                    <form id="form-update" class="glass-panel">
+                        <div class="form-grid">
+                            <div class="form-group full-width">
+                                <label for="upd_nombre">Nombre del Tiburón a Modificar</label>
+                                <input type="text" id="upd_nombre" placeholder="Ej. Gran Tiburón Blanco" required>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <label for="upd_genero">Nuevo Género</label>
+                                <select id="upd_genero" required>
+                                    <option value="" disabled selected>Seleccionar...</option>
+                                    <option value="M">Macho</option>
+                                    <option value="F">Hembra</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large">
+                                Guardar Cambios
+                            </button>
+                        </div>
+                    </form>
+                </section>
+
+                <!-- ELIMINAR -->
+                <section id="view-delete" class="view-section">
+                    <form id="form-delete" class="glass-panel warning-panel">
+                        <div class="warning-icon">⚠️</div>
+                        <h3>Zona de Peligro</h3>
+                        <p class="mb-4 text-muted">Esta acción es irreversible y eliminará el registro de la base de datos Oracle de forma permanente.</p>
+
+                        <div class="form-group">
+                            <label for="del_nombre">Nombre del Tiburón a Eliminar</label>
+                            <input type="text" id="del_nombre" placeholder="Ej. Gran Tiburón Blanco" required>
+                        </div>
+                        
+                        <div class="form-actions mt-4">
+                            <button type="submit" class="btn btn-danger btn-large">
+                                Eliminar Registro
+                            </button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
