@@ -1,0 +1,116 @@
+185027.pintorvacaerickalejandro!tmloadcf.17912.3374917952.-2: 07-04-2026: client high water (0), total client (0)            
+185027.pintorvacaerickalejandro!tmloadcf.17912.3374917952.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+185027.pintorvacaerickalejandro!tmloadcf.17912.3374917952.-2: CMDTUX_CAT:879: INFO: A new file system has been created. (size = 1276 512-byte blocks)
+185027.pintorvacaerickalejandro!tmloadcf.17912.3374917952.-2: CMDTUX_CAT:871: INFO: TUXCONFIG file /home/oracle/Proyecto_Final_SD/tuxconfig has been created
+185039.pintorvacaerickalejandro!tmboot.18012.2692954432.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+185039.pintorvacaerickalejandro!tmboot.18012.2692954432.-2: WARN: CMDTUX_CAT:8423: WARN: Insecure option NONE is set for SECURITY keyword.
+
+185041.pintorvacaerickalejandro!BBL.18029.3215771968.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit, Patch Level (none)
+185041.pintorvacaerickalejandro!BBL.18029.3215771968.0: LIBTUX_CAT:262: INFO: Standard main starting
+185041.pintorvacaerickalejandro!server.18070.3797294720.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+185041.pintorvacaerickalejandro!server.18070.3797294720.0: LIBTUX_CAT:262: INFO: Standard main starting
+185041.pintorvacaerickalejandro!server.18070.3797294720.0: LIBTUX_CAT:525: INFO: Default tpsvrinit() function used
+185106.pintorvacaerickalejandro!server.18070.3797294720.0: Fallo la conexion a BD: ORA-12541: TNS:no listener
+185106.pintorvacaerickalejandro!server.18070.3797294720.0: ERROR SQL en Error al realizar Insert en tiburones: ORA-12541: TNS:no listener
+185106.pintorvacaerickalejandro!server.18070.3797294720.0: ERROR SQL en Error al realizar Insert en tiburones: ORA-01012: not logged on
+185106.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+191141.pintorvacaerickalejandro!tmshutdown.22475.2781002048.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+191141.pintorvacaerickalejandro!tmshutdown.22475.2781002048.-2: LIBTUX_CAT:603: ERROR: TUXCONFIG file /home/oracle/Proyecto_Final_SD/tuxconfig does not exist
+191141.pintorvacaerickalejandro!tmshutdown.22475.2781002048.-2: LIBTUX_CAT:588: ERROR: Unable to open TUXCONFIG file
+191141.pintorvacaerickalejandro!tmshutdown.22475.2781002048.-2: FATAL: internal error: CMDTUX_CAT:754: ERROR: error processing configuration file
+
+191141.pintorvacaerickalejandro!tmshutdown.22475.2781002048.-2: FATAL: internal error: CMDTUX_CAT:1360: ERROR: configuration file not found
+
+191153.pintorvacaerickalejandro!tmipcrm.22523.498850112.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+191153.pintorvacaerickalejandro!tmipcrm.22523.498850112.-2: LIBTUX_CAT:603: ERROR: TUXCONFIG file /home/oracle/Proyecto_Final_SD/tuxconfig does not exist
+191153.pintorvacaerickalejandro!tmipcrm.22523.498850112.-2: LIBTUX_CAT:588: ERROR: Unable to open TUXCONFIG file
+191153.pintorvacaerickalejandro!tmipcrm.22523.498850112.-2: CMDTUX_CAT:4726: ERROR: Unable to read RESOURCES section of TUXCONFIG file
+191206.pintorvacaerickalejandro!tmloadcf.22647.893483328.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+191206.pintorvacaerickalejandro!tmloadcf.22647.893483328.-2: CMDTUX_CAT:879: INFO: A new file system has been created. (size = 1276 512-byte blocks)
+191206.pintorvacaerickalejandro!tmloadcf.22647.893483328.-2: CMDTUX_CAT:871: INFO: TUXCONFIG file /home/oracle/Proyecto_Final_SD/tuxconfig has been created
+191211.pintorvacaerickalejandro!tmboot.22652.2863040832.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+191211.pintorvacaerickalejandro!tmboot.22652.2863040832.-2: WARN: CMDTUX_CAT:8423: WARN: Insecure option NONE is set for SECURITY keyword.
+
+191211.pintorvacaerickalejandro!BBL.22668.1608747328.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit, Patch Level (none)
+191211.pintorvacaerickalejandro!BBL.22668.1608747328.0: LIBTUX_CAT:577: ERROR: Unable to register because the slot is already owned by another process
+191211.pintorvacaerickalejandro!BBL.22668.1608747328.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+191211.pintorvacaerickalejandro!BBL.22668.1608747328.0: CMDTUX_CAT:26: INFO: The BBL is exiting system
+191211.pintorvacaerickalejandro!server.22669.1722310272.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+191211.pintorvacaerickalejandro!server.22669.1722310272.0: LIBTUX_CAT:223: WARN: Duplicate server
+191211.pintorvacaerickalejandro!server.22669.1722310272.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+191238.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+191239.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+191317.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+191318.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+191326.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+191327.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+191337.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+191338.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+191346.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+191346.pintorvacaerickalejandro!server.18070.3797294720.0: Delete exitoso: Se eliminaron 1 registro(s).
+191347.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+193657.pintorvacaerickalejandro!tmboot.27264.2185222464.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+193657.pintorvacaerickalejandro!tmboot.27264.2185222464.-2: WARN: CMDTUX_CAT:8423: WARN: Insecure option NONE is set for SECURITY keyword.
+
+193657.pintorvacaerickalejandro!BBL.27280.1056131392.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit, Patch Level (none)
+193657.pintorvacaerickalejandro!BBL.27280.1056131392.0: LIBTUX_CAT:577: ERROR: Unable to register because the slot is already owned by another process
+193657.pintorvacaerickalejandro!BBL.27280.1056131392.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+193657.pintorvacaerickalejandro!BBL.27280.1056131392.0: CMDTUX_CAT:26: INFO: The BBL is exiting system
+193657.pintorvacaerickalejandro!server.27281.2970087040.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+193657.pintorvacaerickalejandro!server.27281.2970087040.0: LIBTUX_CAT:223: WARN: Duplicate server
+193657.pintorvacaerickalejandro!server.27281.2970087040.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+201512.pintorvacaerickalejandro!?proc.34434.1124174144.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201512.pintorvacaerickalejandro!?proc.34434.1124174144.0: LIBTUX_CAT:602: ERROR: TUXCONFIG environment variable not set
+201512.pintorvacaerickalejandro!?proc.34434.1124174144.0: LIBTUX_CAT:588: ERROR: Unable to open TUXCONFIG file
+201546.pintorvacaerickalejandro!tmboot.34540.3017685312.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201546.pintorvacaerickalejandro!tmboot.34540.3017685312.-2: LIBTUX_CAT:602: ERROR: TUXCONFIG environment variable not set
+201546.pintorvacaerickalejandro!tmboot.34540.3017685312.-2: LIBTUX_CAT:588: ERROR: Unable to open TUXCONFIG file
+201546.pintorvacaerickalejandro!tmboot.34540.3017685312.-2: FATAL: internal error: CMDTUX_CAT:754: ERROR: error processing configuration file
+
+201546.pintorvacaerickalejandro!tmboot.34540.3017685312.-2: FATAL: internal error: CMDTUX_CAT:1360: ERROR: configuration file not found
+
+201633.pintorvacaerickalejandro!tmshutdown.34839.945539392.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201633.pintorvacaerickalejandro!tmshutdown.34839.945539392.-2: LIBTUX_CAT:602: ERROR: TUXCONFIG environment variable not set
+201633.pintorvacaerickalejandro!tmshutdown.34839.945539392.-2: LIBTUX_CAT:588: ERROR: Unable to open TUXCONFIG file
+201633.pintorvacaerickalejandro!tmshutdown.34839.945539392.-2: FATAL: internal error: CMDTUX_CAT:754: ERROR: error processing configuration file
+
+201633.pintorvacaerickalejandro!tmshutdown.34839.945539392.-2: FATAL: internal error: CMDTUX_CAT:1360: ERROR: configuration file not found
+
+201826.pintorvacaerickalejandro!tmloadcf.35284.3335383360.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201826.pintorvacaerickalejandro!tmloadcf.35284.3335383360.-2: CMDTUX_CAT:879: INFO: A new file system has been created. (size = 1276 512-byte blocks)
+201826.pintorvacaerickalejandro!tmloadcf.35284.3335383360.-2: CMDTUX_CAT:871: INFO: TUXCONFIG file /home/oracle/Proyecto_Final_SD/tuxconfig has been created
+201832.pintorvacaerickalejandro!tmboot.35293.1359350080.-2: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201832.pintorvacaerickalejandro!tmboot.35293.1359350080.-2: WARN: CMDTUX_CAT:8423: WARN: Insecure option NONE is set for SECURITY keyword.
+
+201832.pintorvacaerickalejandro!BBL.35310.3216836928.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit, Patch Level (none)
+201832.pintorvacaerickalejandro!BBL.35310.3216836928.0: LIBTUX_CAT:577: ERROR: Unable to register because the slot is already owned by another process
+201832.pintorvacaerickalejandro!BBL.35310.3216836928.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+201832.pintorvacaerickalejandro!BBL.35310.3216836928.0: CMDTUX_CAT:26: INFO: The BBL is exiting system
+201832.pintorvacaerickalejandro!server.35311.2739117696.0: 07-04-2026: Tuxedo Version 22.1.1.0.0, 64-bit
+201832.pintorvacaerickalejandro!server.35311.2739117696.0: LIBTUX_CAT:223: WARN: Duplicate server
+201832.pintorvacaerickalejandro!server.35311.2739117696.0: LIBTUX_CAT:248: ERROR: System init function failed, Uunixerr = 
+201846.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+201847.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202244.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202245.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202435.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202436.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202451.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202452.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202509.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202510.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202515.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202515.pintorvacaerickalejandro!server.18070.3797294720.0: ERROR SQL en Error al realizar SELECT en tiburones: 
+202516.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202558.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202558.pintorvacaerickalejandro!server.18070.3797294720.0: ERROR SQL en Error al realizar SELECT en tiburones: 
+202559.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202612.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202613.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202733.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202734.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+202955.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+202956.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.
+203021.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion exitosa a la base de datos Oracle (Contexto ORACLE2).
+203021.pintorvacaerickalejandro!server.18070.3797294720.0: Delete exitoso: Se eliminaron 1 registro(s).
+203022.pintorvacaerickalejandro!server.18070.3797294720.0: Conexion a BD cerrada correctamente.

@@ -1,0 +1,62 @@
+#include <stdio.h>
+#include <string.h>
+#include <atmi.h>
+#include <fml32.h>
+#include <userlog.h>
+#include "servicios.h"
+#include "variables.flds.h"
+
+#define SQLCA_STORAGE_CLASS static
+EXEC SQL INCLUDE SQLCA;
+EXEC SQL DECLARE ORACLE2 DATABASE;
+
+void ejecutar_delete(TPSVCINFO *rqst) {
+    FBFR32 *transb = (FBFR32 *)rqst->data;
+    paramConexion svL_paramCon;
+
+    // declarar el nombre en la seccion que entiende oracle
+    EXEC SQL BEGIN DECLARE SECTION;
+        char h_nombre[50];
+    EXEC SQL END DECLARE SECTION;
+
+    // extraer el nombre desde el buffer fml32 enviado por el cliente
+    if (Fget32(transb, NOMBRE, 0, h_nombre, 0) < 0) {
+        userlog("Error: No se recibio el NOMBRE para ejecutar el DELETE");
+        tpreturn(TPFAIL, 0, rqst->data, 0, 0);
+    }
+
+    // credenciales de conexion
+    strcpy(svL_paramCon.usuario_DB, "bakaa");
+    strcpy(svL_paramCon.password_DB, "bakaa");
+    strcpy(svL_paramCon.name_DB, "//localhost:1521/ORCLPDB1");
+
+    conectando_aDB(&svL_paramCon);
+    
+    EXEC SQL WHENEVER SQLERROR DO sqlError("Error al realizar DELETE en tabla tiburones");
+
+    // ejecutar el borrado inyectando la variable host
+    EXEC SQL AT ORACLE2 
+        DELETE FROM tiburones WHERE nombre_apodo = :h_nombre;
+    EXEC SQL AT ORACLE2 COMMIT;
+
+    // si la eliminacion fallo por error de base de datos retornamos error al cliente
+    if (sqlca.sqlcode < 0) {
+        cierraConexion();
+        tpreturn(TPFAIL, 0, (char *)transb, 0, 0);
+    }
+
+    // verificar cuantas filas se borraron realmente
+    if (sqlca.sqlerrd[2] == 0) {
+        userlog("Advertencia: No se encontro registro con nombre %s", h_nombre);
+    } else {
+        userlog("Delete exitoso: Se eliminaron %d registro(s).", sqlca.sqlerrd[2]);
+    }
+
+    cierraConexion();
+
+    // devolver una respuesta limpia al cliente
+    Finit32(transb, Fsizeof32(transb));
+    Fadd32(transb, NOMBRE, h_nombre, 0);
+
+    tpreturn(TPSUCCESS, 0, (char *)transb, 0, 0);
+}
